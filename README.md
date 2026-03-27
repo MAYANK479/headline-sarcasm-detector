@@ -5,8 +5,6 @@
 ![Status](https://img.shields.io/badge/Status-Complete-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Author: Mayank Pandey**
-
 This project builds a text classification model on the `Sarcasm_Headlines_Dataset.json` dataset and predicts whether a headline is sarcastic or not.
 
 The implementation lives in [detector.ipynb](/Users/mayankpandey/Downloads/AI_Text_Detector/detector.ipynb) and includes:
@@ -210,3 +208,7 @@ Current dependencies are listed in [requirements.txt](/Users/mayankpandey/Downlo
 - Dataset features can create misleadingly high accuracy when they leak label information.
 - Confusion matrices and train/validation curves make model behavior easier to explain.
 - A text-only baseline is important for understanding whether the model is learning language patterns or dataset shortcuts.
+
+## Author
+
+**Mayank Pandey**
