@@ -1,5 +1,12 @@
 # AI Text Detector
 
+![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-f7931e?logo=scikitlearn&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-success)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+**Author: Mayank Pandey**
+
 This project builds a text classification model on the `Sarcasm_Headlines_Dataset.json` dataset and predicts whether a headline is sarcastic or not.
 
 The implementation lives in [detector.ipynb](/Users/mayankpandey/Downloads/AI_Text_Detector/detector.ipynb) and includes:
