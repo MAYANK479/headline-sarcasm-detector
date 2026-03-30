@@ -7,6 +7,12 @@
 
 This project builds a text classification model on the `Sarcasm_Headlines_Dataset.json` dataset and predicts whether a headline is sarcastic or not.
 
+## Project Description
+
+AI Text Detector is a machine learning project designed to identify whether a news headline is sarcastic or not sarcastic. The system is built using Python and scikit-learn and is trained on the Sarcasm Headlines Dataset. It preprocesses headline text, extracts the source domain from article links, and converts the inputs into numerical features using TF-IDF and one-hot encoding. These features are then used by a `LinearSVC` classifier to perform binary classification.
+
+The project is implemented in a Jupyter notebook for step-by-step training, evaluation, and visualization, and it also includes a command-line script for testing custom headlines. Along with model prediction, the project presents performance metrics such as accuracy, classification report, confusion matrix, and training curves. It also highlights an important machine learning insight: when metadata such as source domain is included, the model can achieve very high accuracy because the dataset contains strong source-label correlations.
+
 The implementation lives in [detector.ipynb](/Users/mayankpandey/Downloads/AI_Text_Detector/detector.ipynb) and includes:
 
 - data loading and preprocessing
